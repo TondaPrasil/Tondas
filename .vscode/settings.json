@@ -1,0 +1,10 @@
+{
+  "files.associations": {
+    "*.mj": "tondas"
+  },
+  "[tondas]": {
+    "editor.tabSize": 2,
+    "editor.insertSpaces": true,
+    "editor.wordBasedSuggestions": "off"
+  }
+}

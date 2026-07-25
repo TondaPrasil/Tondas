@@ -1,0 +1,37 @@
+{
+  "Výpis textu": {
+    "prefix": "rekni",
+    "body": "rekni \"${1:text}\"",
+    "description": "Vypíše text na terminál"
+  },
+  "Deklarace čísla": {
+    "prefix": "over cislo",
+    "body": "over cislo ${1:nazev} = ${2:0}",
+    "description": "Vytvoří proměnnou typu cislo"
+  },
+  "Deklarace textu": {
+    "prefix": "over text",
+    "body": "over text ${1:nazev} = \"${2:hodnota}\"",
+    "description": "Vytvoří proměnnou typu text"
+  },
+  "Podmínka": {
+    "prefix": "pokud",
+    "body": "pokud ${1:x} je vetsi nez ${2:3} tak rekni \"${3:vysledek}\"",
+    "description": "Podmíněné vykonání příkazu"
+  },
+  "Cyklus": {
+    "prefix": "opakuj",
+    "body": "opakuj ${1:5} krat: rekni \"${2:ahoj}\"",
+    "description": "Opakuje příkaz zadaný počet krát"
+  },
+  "Vstup od uživatele": {
+    "prefix": "zeptej se",
+    "body": "zeptej se \"${1:Otázka?}\" a uloz do ${2:jmeno}",
+    "description": "Načte vstup od uživatele do proměnné"
+  },
+  "Komentář": {
+    "prefix": "komentar",
+    "body": "# ${1:poznámka}",
+    "description": "Řádkový komentář"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "name": "tondas-language",
+  "displayName": "Tondas",
+  "description": "Zvýraznění syntaxe, snippets a podpora souborů .mj pro jazyk Tondas.",
+  "version": "0.1.0",
+  "publisher": "tondas",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.75.0"
+  },
+  "categories": [
+    "Programming Languages"
+  ],
+  "contributes": {
+    "languages": [
+      {
+        "id": "tondas",
+        "aliases": [
+          "Tondas",
+          "tondas"
+        ],
+        "extensions": [
+          ".mj"
+        ],
+        "configuration": "./language-configuration.json",
+        "icon": {
+          "light": "./icons/tondas.svg",
+          "dark": "./icons/tondas.svg"
+        }
+      }
+    ],
+    "grammars": [
+      {
+        "language": "tondas",
+        "scopeName": "source.tondas",
+        "path": "./syntaxes/tondas.tmLanguage.json"
+      }
+    ],
+    "snippets": [
+      {
+        "language": "tondas",
+        "path": "./snippets/tondas.code-snippets"
+      }
+    ]
+  }
+}
