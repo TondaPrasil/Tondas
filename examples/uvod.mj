@@ -1,0 +1,17 @@
+# Ukázkový program v jazyce Tondas
+# Spuštění: python tondas.py examples/uvod.mj
+
+rekni "Ahoj světe! Vítej v jazyce Tondas."
+
+over cislo x = 5
+over cislo limit = 3
+
+pokud x je vetsi nez limit tak rekni "Číslo je větší než limit."
+pokud x je mensi nez 2 tak rekni "Číslo je velmi malé."
+
+opakuj 3 krat: rekni "Opakování funguje!"
+
+zeptej se "Jak se jmenuješ?" a uloz do jmeno
+rekni "Ahoj,"
+rekni jmeno
+rekni "! Program dokončen."
